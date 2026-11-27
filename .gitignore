@@ -1,0 +1,14 @@
+# Virtual environment
+myenv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment / secrets
+.env
+database.init
+
+# Dataset
+test_knight
+train_knight
